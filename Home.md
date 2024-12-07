@@ -1,7 +1,6 @@
 Welcome to the mynotes wiki!
-# Books
-# Important Links
-# 
+## Books
+## Important Links
 
 * [YouTube](https://www.youtube.com/)
 
